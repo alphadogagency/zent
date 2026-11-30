@@ -247,22 +247,24 @@
       line-height: 1.6;
       color: var(--text-mid);
     }
-    .opening-card .apply-link {
+    .opening-card .apply-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.45rem;
       margin-top: 0.9rem;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #33688a;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      transition: color .2s;
+      background: var(--sage-deep);
+      color: #fff;
+      padding: 0.55rem 1.3rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: background .3s, transform .3s;
     }
-    .opening-card .apply-link:hover { color: var(--sage-deep); text-decoration-thickness: 2px; }
-    .opening-card .apply-link svg {
-      width: 14px;
-      height: 14px;
+    .opening-card .apply-btn:hover { background: #336a8c; transform: translateY(-1px); }
+    .opening-card .apply-btn svg {
+      width: 15px;
+      height: 15px;
       margin-top: 0;
       stroke: currentColor;
     }
@@ -560,17 +562,25 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
           <div>
             <strong>Expanded Duties Dental Assistant</strong>
-            <span>We&rsquo;re currently hiring an Expanded Duties Dental Assistant to join our team. To apply, email us your resume using the button below.</span>
+            <span>We&rsquo;re currently hiring an Expanded Duties Dental Assistant to join our team. To apply, email us your resume.</span>
+            <a class="apply-btn" href="mailto:doctors@zentfamilydentistry.com?cc=om@zentfamilydentistry.com&amp;subject=Application%20%E2%80%94%20Expanded%20Duties%20Dental%20Assistant">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Apply via Email
+            </a>
           </div>
         </div>
         <div class="opening-card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
           <div>
             <strong>Part-Time Dental Hygienist</strong>
-            <span>We&rsquo;re also hiring a part-time Dental Hygienist. To apply, email us your resume using the button below.</span>
+            <span>We&rsquo;re also hiring a part-time Dental Hygienist. To apply, email us your resume.</span>
+            <a class="apply-btn" href="mailto:doctors@zentfamilydentistry.com?cc=om@zentfamilydentistry.com&amp;subject=Application%20%E2%80%94%20Part-Time%20Dental%20Hygienist">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Apply via Email
+            </a>
           </div>
         </div>
-        <p>Interested in joining our team? We&rsquo;d love to hear from you.</p>
+        <p>Don&rsquo;t see the right fit? We&rsquo;d still love to hear from you.</p>
         <a class="email-cta" href="mailto:doctors@zentfamilydentistry.com?cc=om@zentfamilydentistry.com&amp;subject=Career%20Inquiry%20%E2%80%94%20Zent%20Family%20Dentistry">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           Email Us Your Resume
