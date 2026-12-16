@@ -451,11 +451,8 @@
       margin: 0 auto;
       align-items: start;
     }
-    .doctors-grid .doctor-card.featured {
-      grid-column: span 2;
-    }
-    @media (max-width: 700px) {
-      .doctors-grid .doctor-card.featured { grid-column: auto; }
+    @media (min-width: 901px) {
+      #meet-the-doctors .doctors-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .doctor-card {
       background: var(--warm-white);
@@ -597,7 +594,7 @@
       color: var(--text-light);
       margin-bottom: 0.3rem;
     }
-    .doctors, #meet-the-doctors, #meet-the-team, #dr-alshatti, #about { scroll-margin-top: 110px; }
+    .doctors, #meet-the-doctors, #meet-the-team, #about { scroll-margin-top: 110px; }
 
     /* Stagger children */
     .stagger-children > * {
@@ -1060,7 +1057,7 @@
         </div>
         <div class="doctors-intro-body">
           <p>Drs. Zent are dedicated to providing their patients with the highest quality care by practicing conservative, preventative dentistry. They believe in a comprehensive approach to treating patients&rsquo; oral health with the goal of providing healthy smiles that last a lifetime.</p>
-          <p>Together with their associates and a team of hygienists, assistants, and coordinators, they&rsquo;ve built a practice where patients are treated like family. Get to know everyone below.</p>
+          <p>Together with Dr. Tracy Kelsey and a team of hygienists, assistants, and coordinators, they&rsquo;ve built a practice where patients are treated like family. Get to know everyone below.</p>
         </div>
       </div>
     </div>
@@ -1075,7 +1072,7 @@
       </div>
       <div id="meet-the-doctors" class="team-panel" role="tabpanel" aria-labelledby="tab-doctors" tabindex="0">
         <div class="doctors-grid">
-        <div class="doctor-card featured reveal">
+        <div class="doctor-card reveal">
           <div class="doctor-img">
             <img src="/assets/wix/2b226c_3b399326cc324ff5ab4a5102e6bb7032.jpg" alt="Dr. Stephen A. Zent" style="width:100%;height:100%;object-fit:cover;">
           </div>
@@ -1093,7 +1090,7 @@
             <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-stephen"><span>See more</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           </div>
         </div>
-        <div class="doctor-card featured reveal">
+        <div class="doctor-card reveal">
           <div class="doctor-img">
             <img src="/assets/wix/2b226c_386847762a1849c8ace4737ce831513d.jpg" alt="Dr. Sheena K. Zent" style="width:100%;height:100%;object-fit:cover;">
           </div>
@@ -1111,7 +1108,7 @@
             <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-sheena"><span>See more</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           </div>
         </div>
-        <div class="doctor-card featured reveal">
+        <div class="doctor-card reveal">
           <div class="doctor-img">
             <img src="/assets/wix/2b226c_b2126889aa444ea0a76a6a2fe332bbaa.jpeg" alt="Dr. Tracy Kelsey" style="width:100%;height:100%;object-fit:cover;">
           </div>
@@ -1125,22 +1122,6 @@
               <p>When not working with patients, Dr. Kelsey loves spending time with her family and friends, traveling, pilates, spending time outdoors and cooking.</p>
             </div>
             <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-kelsey"><span>See more</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-          </div>
-        </div>
-        <div class="doctor-card featured reveal" id="dr-alshatti">
-          <div class="doctor-img">
-            <img src="/assets/dr-alshatti.jpg" alt="Dr. Farouk Alshatti" style="width:100%;height:100%;object-fit:cover;">
-          </div>
-          <div class="doctor-info">
-            <div class="doctor-eyebrow">Get to know</div>
-            <h3>Dr. Farouk Alshatti</h3>
-            <div class="credential">Associate Dentist &middot; DDS</div>
-            <div class="doctor-bio" id="bio-alshatti">
-              <p>Dr. Alshatti earned his Doctor of Dental Surgery (DDS) degree from the University of Minnesota School of Dentistry and completed an Advanced Education in General Dentistry (AEGD) residency at the South Texas Veterans Health Care System in San Antonio. During his residency, Dr. Alshatti received advanced training in comprehensive general dentistry while caring for a diverse patient population with a wide range of restorative, surgical, and complex dental needs. His training emphasized comprehensive treatment planning, digital dentistry, endodontics, implant placement and restoration, oral surgery, bone grafting, and IV moderate sedation, allowing him to provide a broad scope of care with confidence and precision.</p>
-              <p>Dr. Alshatti enjoys combining science, technology, and artistry to help patients achieve healthy, functional, and confident smiles. He believes in taking the time to understand each patient&rsquo;s goals, explain treatment options clearly, and develop comprehensive treatment plans that focus on long-term oral health. He is a member of the American Dental Association, the Academy of General Dentistry, the Indiana Dental Association, and the Chicago Dental Society.</p>
-              <p>Outside the office, Dr. Alshatti enjoys playing pickleball, hiking, cooking, and spending time with friends and family. He is excited to join the team at Zent Family Dentistry and looks forward to building lasting relationships with patients while serving the South Bend community.</p>
-            </div>
-            <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-alshatti"><span>See more</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           </div>
         </div>
         </div>
@@ -1545,11 +1526,6 @@
     function syncTabToHash() {
       if (location.hash === '#meet-the-team') activateTab(document.getElementById('tab-team'), false);
       else if (location.hash === '#meet-the-doctors' || location.hash === '#doctors') activateTab(document.getElementById('tab-doctors'), false);
-      else if (location.hash === '#dr-alshatti') {
-        activateTab(document.getElementById('tab-doctors'), false);
-        const card = document.getElementById('dr-alshatti');
-        if (card) requestAnimationFrame(() => card.scrollIntoView());
-      }
     }
     window.addEventListener('hashchange', syncTabToHash);
     syncTabToHash();

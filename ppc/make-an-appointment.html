@@ -756,9 +756,10 @@
       }
       .doctor-grid {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 23px;
-        margin-top: 42px;
+        max-width: 900px;
+        margin: 42px auto 0;
       }
       .doctor-card {
         border-radius: 20px;
@@ -1229,6 +1230,11 @@
         }
         .doctor-grid {
           grid-template-columns: repeat(2, 1fr);
+        }
+        .doctor-card:last-child:nth-child(odd) {
+          grid-column: 1 / -1;
+          justify-self: center;
+          width: calc(50% - 8px);
         }
         .doctor-photo {
           aspect-ratio: 1.15;
@@ -1885,7 +1891,7 @@
                 />
               </svg>
               <div>
-                <strong>4 dentists. One caring team.</strong
+                <strong>3 dentists. One caring team.</strong
                 ><span>Care for every generation</span>
               </div>
             </div>
@@ -2170,10 +2176,9 @@
             </h2>
             <p>
               Drs. Stephen and Sheena Zent opened their family dental practice
-              in South Bend in 2012. Together with associate dentists Dr. Tracy
-              Kelsey and Dr. Farouk Alshatti and a team of hygienists,
-              assistants and coordinators, they've built a dental office where
-              patients are treated like family.
+              in South Bend in 2012. Together with associate dentist Dr. Tracy
+              Kelsey and a team of hygienists, assistants and coordinators,
+              they've built a dental office where patients are treated like family.
             </p>
           </div>
           <div class="doctor-grid">
@@ -2244,31 +2249,6 @@
                 <h3>Dr. Tracy Kelsey</h3>
                 <p>Tufts University School of Dental Medicine</p>
                 <span class="doctor-note">Certified Invisalign provider</span>
-              </div>
-            </article>
-            <article class="doctor-card">
-              <div class="doctor-photo">
-                <img
-                  src="/assets/ppc/dr-farouk-alshatti-400.webp"
-                  srcset="
-                    /assets/ppc/dr-farouk-alshatti-200.webp 200w,
-                    /assets/ppc/dr-farouk-alshatti-400.webp 400w
-                  "
-                  sizes="(max-width: 600px) calc((100vw - 56px) / 2), (max-width: 900px) 40vw, 280px"
-                  width="400"
-                  height="400"
-                  alt="Dr. Farouk Alshatti, DDS, at Zent Family Dentistry"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="doctor-info">
-                <span class="degree">DDS</span>
-                <h3>Dr. Farouk Alshatti</h3>
-                <p>University of Minnesota School of Dentistry</p>
-                <span class="doctor-note"
-                  >Advanced general dentistry residency</span
-                >
               </div>
             </article>
           </div>
