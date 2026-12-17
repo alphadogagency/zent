@@ -467,8 +467,12 @@
       position: relative;
       background: var(--sage-light);
     }
-    .doctor-img img { object-position: center 15%; }
-    .doctor-img-placeholder img { object-position: center; }
+    .doctor-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+    }
     .doctor-info { padding: 2rem; }
     .doctor-info h3 {
       font-family: var(--font-display);
@@ -527,38 +531,6 @@
     .bio-toggle:hover span { text-decoration: underline; }
     .bio-toggle svg { transition: transform .35s; }
     .bio-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-
-    /* Headshot placeholder (photo coming soon) */
-    .doctor-img-placeholder {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #fff;
-    }
-    .doctor-img-placeholder img {
-      width: 62%;
-      max-width: 250px;
-      height: auto;
-      object-fit: contain;
-    }
-    .photo-soon {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(31, 79, 110, 0.92);
-      color: #fff;
-      font-size: 0.95rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      opacity: 0;
-      transition: opacity .35s;
-    }
-    .doctor-card:hover .photo-soon,
-    .doctor-card:focus-within .photo-soon { opacity: 1; }
-
 
     /* Doctors/Team tabs */
     .team-tabs {
@@ -1074,7 +1046,8 @@
         <div class="doctors-grid">
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_3b399326cc324ff5ab4a5102e6bb7032.jpg" alt="Dr. Stephen A. Zent" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/dr-stephen-zent-440.webp" srcset="/assets/team/dr-stephen-zent-880.webp 2x"
+                 width="440" height="440" alt="Dr. Stephen A. Zent" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1092,7 +1065,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_386847762a1849c8ace4737ce831513d.jpg" alt="Dr. Sheena K. Zent" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/dr-sheena-zent-440.webp" srcset="/assets/team/dr-sheena-zent-880.webp 2x"
+                 width="440" height="440" alt="Dr. Sheena K. Zent" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1110,7 +1084,7 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_b2126889aa444ea0a76a6a2fe332bbaa.jpeg" alt="Dr. Tracy Kelsey" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/wix/2b226c_b2126889aa444ea0a76a6a2fe332bbaa.jpeg" alt="Dr. Tracy Kelsey">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1129,9 +1103,9 @@
       <div id="meet-the-team" class="team-panel" role="tabpanel" aria-labelledby="tab-team" tabindex="0" hidden>
         <div class="doctors-grid">
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Sarah Grimes (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/sarah-440.webp" srcset="/assets/team/sarah-880.webp 2x"
+                 width="440" height="440" alt="Sarah Grimes" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1144,7 +1118,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_d1c181cee09541709cb0ff7b9191962f.jpg" alt="Maiya" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/maiya-440.webp" srcset="/assets/team/maiya-880.webp 2x"
+                 width="440" height="440" alt="Maiya" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1158,7 +1133,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_e34f6f7c75f547c4b38125c0ff829513.jpg" alt="Sydney" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/sydney-440.webp" srcset="/assets/team/sydney-880.webp 2x"
+                 width="440" height="440" alt="Sydney" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1171,9 +1147,9 @@
           </div>
         </div>
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Leilany (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/leilany-440.webp" srcset="/assets/team/leilany-880.webp 2x"
+                 width="440" height="440" alt="Leilany" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1185,9 +1161,9 @@
           </div>
         </div>
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Andrea (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/andrea-440.webp" srcset="/assets/team/andrea-880.webp 2x"
+                 width="440" height="440" alt="Andrea" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1200,7 +1176,7 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_3e28cb4d078f47569c355fe5fc0b9104.png" alt="Jaci" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/wix/2b226c_3e28cb4d078f47569c355fe5fc0b9104.png" alt="Jaci">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1214,7 +1190,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_f0f6a31caa354a1883fdeafbc86b3244.png" alt="Audrey" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/audrey-440.webp" srcset="/assets/team/audrey-880.webp 2x"
+                 width="440" height="440" alt="Audrey" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1228,7 +1205,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_0e40ad09a73c4e22add137fd569e8292.png" alt="Lynn" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/lynn-440.webp" srcset="/assets/team/lynn-880.webp 2x"
+                 width="440" height="440" alt="Lynn" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1243,7 +1221,7 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_0a45360f518f4fc39bf30410af34db45.png" alt="Jaime" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/wix/2b226c_0a45360f518f4fc39bf30410af34db45.png" alt="Jaime">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1257,7 +1235,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_02b7ba5c93894782bdf587ed1e6a62f2.png" alt="Tracy" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/tracy-440.webp" srcset="/assets/team/tracy-880.webp 2x"
+                 width="440" height="440" alt="Tracy" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1271,9 +1250,9 @@
           </div>
         </div>
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Shae (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/shae-440.webp" srcset="/assets/team/shae-880.webp 2x"
+                 width="440" height="440" alt="Shae" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1286,9 +1265,9 @@
           </div>
         </div>
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Alexis (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/alexis-440.webp" srcset="/assets/team/alexis-880.webp 2x"
+                 width="440" height="440" alt="Alexis" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1302,9 +1281,9 @@
           </div>
         </div>
         <div class="doctor-card reveal">
-          <div class="doctor-img doctor-img-placeholder">
-            <img src="/assets/logo/2b226c_219e7198a8464dc08dbd784a24859bc6.avif" alt="Lauren (photo coming soon)">
-            <div class="photo-soon" aria-hidden="true">Photo Coming Soon</div>
+          <div class="doctor-img">
+            <img src="/assets/team/lauren-440.webp" srcset="/assets/team/lauren-880.webp 2x"
+                 width="440" height="440" alt="Lauren" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1320,7 +1299,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_70f431357d424cd88184f5f622c1c5c2.png" alt="Martha" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/martha-440.webp" srcset="/assets/team/martha-880.webp 2x"
+                 width="440" height="440" alt="Martha" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1334,7 +1314,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_7521625fccf84c57a1ca3f94ec7b8b5f.png" alt="Saleena" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/saleena-440.webp" srcset="/assets/team/saleena-880.webp 2x"
+                 width="440" height="440" alt="Saleena" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1348,7 +1329,7 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_a89689b140564416836bceb1307e6d53.jpg" alt="Serena" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/wix/2b226c_a89689b140564416836bceb1307e6d53.jpg" alt="Serena">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1362,7 +1343,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_a642993b54bf40d7b9fccb85259871e5.jpg" alt="Bel&eacute;n" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/belen-440.webp" srcset="/assets/team/belen-880.webp 2x"
+                 width="440" height="440" alt="Bel&eacute;n" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
@@ -1377,7 +1359,8 @@
         </div>
         <div class="doctor-card reveal">
           <div class="doctor-img">
-            <img src="/assets/wix/2b226c_c9d9c86131954552bc5edc495e443667.jpg" alt="Dena" style="width:100%;height:100%;object-fit:cover;">
+            <img src="/assets/team/dena-440.webp" srcset="/assets/team/dena-880.webp 2x"
+                 width="440" height="440" alt="Dena" loading="lazy" decoding="async">
           </div>
           <div class="doctor-info">
             <div class="doctor-eyebrow">Get to know</div>
